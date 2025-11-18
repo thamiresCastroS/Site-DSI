@@ -1,0 +1,146 @@
+.container{
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+    min-height: 100vh;
+}
+
+header{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background: white;
+    color: rgb(77, 0, 0);
+    text-align: center;
+    padding: 5px;
+}
+
+header h1{
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+hr{
+    border: none;
+    height: 2px;
+    background-color: rgb(77, 0, 0);
+    margin: 5px 0;
+}
+
+nav{
+    background: black;
+    padding: 10px;
+}
+
+ a{
+    color: white;
+    text-decoration: none;
+ }
+
+ a:hover{
+    color: rgb(255, 0, 191);
+ }
+
+nav ul{
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+main{
+    background: white;
+    margin: 0 15%;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.slideshow{
+    width: 400px;
+    height: 250px;
+    overflow: hidden;
+    position: relative;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.slides{
+    display: flex;
+    width: 400%;
+    animation: slide 12s infinite;
+}
+
+.slides img{
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+}
+
+footer{
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.produtos{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.produto {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 300px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.produto img{
+    width: 100%;
+    border-radius: 6px;
+}
+
+.produto h2{
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.preco {
+  font-size: 18px;
+  color: #e91e63;
+  font-weight: bold;
+}
+
+.botao{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #e91e63;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.botao:hover{
+    background-color: #c2185b;
+}
+
+@keyframes slide {
+  0%   { transform: translateX(0); }
+  25%  { transform: translateX(-400px); }
+  50%  { transform: translateX(-800px); }
+  75%  { transform: translateX(-1200px); }
+  100% { transform: translateX(0); }
+}
